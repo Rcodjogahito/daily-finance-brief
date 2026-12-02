@@ -1,5 +1,5 @@
 # RSS Source Health Report
-Generated: 2026-11-01 15:52 UTC
+Generated: 2026-12-02 06:39 UTC
 
 | Status | Source | Failure Rate | URL |
 |--------|--------|:------------:|-----|
@@ -17,6 +17,13 @@ Generated: 2026-11-01 15:52 UTC
 | 🔴 DEAD | BIS Research | 100% | https://www.bis.org/doclist/bis_rss.xml... |
 | 🔴 DEAD | IMF News | 100% | https://www.imf.org/en/News/rss... |
 | 🔴 DEAD | Reuters Commodities | 100% | https://www.reutersagency.com/feed/?best-topics=commodities... |
+| 🔴 DEAD | OPEC / Oil Market | 100% | https://news.google.com/rss/search?q=(OPEC+OR+%22oil+product... |
+| 🟡 DEGRADED | CNBC Finance | 67% | https://www.cnbc.com/id/10000664/device/rss/rss.html... |
+| 🟡 DEGRADED | MarketWatch | 33% | https://feeds.marketwatch.com/marketwatch/topstories/... |
+| 🟡 DEGRADED | Fitch | 33% | https://news.google.com/rss/search?q=Fitch+rating+(downgrade... |
+| 🟡 DEGRADED | Macro Global (GNews) | 33% | https://news.google.com/rss/search?q=(inflation+OR+CPI+OR+PM... |
+| 🟡 DEGRADED | Banking Results | 33% | https://news.google.com/rss/search?q=(bank+OR+banque)+(resul... |
+| 🟡 DEGRADED | Commodities / Agri | 33% | https://news.google.com/rss/search?q=(wheat+OR+corn+OR+soybe... |
 | 🟢 OK | FT Companies | 0% | https://www.ft.com/companies?format=rss... |
 | 🟢 OK | FT Markets | 0% | https://www.ft.com/markets?format=rss... |
 | 🟢 OK | WSJ Business | 0% | https://feeds.a.dj.com/rss/RSSWSJD.xml... |
@@ -24,8 +31,6 @@ Generated: 2026-11-01 15:52 UTC
 | 🟢 OK | Economist Finance | 0% | https://www.economist.com/finance-and-economics/rss.xml... |
 | 🟢 OK | Economist Business | 0% | https://www.economist.com/business/rss.xml... |
 | 🟢 OK | Bloomberg (GNews) | 0% | https://news.google.com/rss/search?q=site:bloomberg.com+when... |
-| 🟢 OK | CNBC Finance | 0% | https://www.cnbc.com/id/10000664/device/rss/rss.html... |
-| 🟢 OK | MarketWatch | 0% | https://feeds.marketwatch.com/marketwatch/topstories/... |
 | 🟢 OK | Le Monde Économie | 0% | https://www.lemonde.fr/economie/rss_full.xml... |
 | 🟢 OK | Le Figaro Eco | 0% | https://www.lefigaro.fr/rss/figaro_economie.xml... |
 | 🟢 OK | ECB Press | 0% | https://www.ecb.europa.eu/rss/press.html... |
@@ -34,7 +39,6 @@ Generated: 2026-11-01 15:52 UTC
 | 🟢 OK | ESM/ESRB (GNews) | 0% | https://news.google.com/rss/search?q=(ESM+OR+ESRB+OR+%22Euro... |
 | 🟢 OK | S&P Ratings | 0% | https://news.google.com/rss/search?q=%22S%26P+Global%22+rati... |
 | 🟢 OK | Moody's | 0% | https://news.google.com/rss/search?q=Moody%27s+rating+(downg... |
-| 🟢 OK | Fitch | 0% | https://news.google.com/rss/search?q=Fitch+rating+(downgrade... |
 | 🟢 OK | M&A Deals | 0% | https://news.google.com/rss/search?q=(%22acquires%22+OR+%22m... |
 | 🟢 OK | LevFin | 0% | https://news.google.com/rss/search?q=(%22leveraged+loan%22+O... |
 | 🟢 OK | PE / Buyouts | 0% | https://news.google.com/rss/search?q=(%22buyout%22+OR+%22LBO... |
@@ -47,18 +51,14 @@ Generated: 2026-11-01 15:52 UTC
 | 🟢 OK | Retail / Luxe | 0% | https://news.google.com/rss/search?q=(LVMH+OR+Kering+OR+Herm... |
 | 🟢 OK | Healthcare / Pharma | 0% | https://news.google.com/rss/search?q=(pharma+OR+biotech+OR+h... |
 | 🟢 OK | Real Estate | 0% | https://news.google.com/rss/search?q=(%22real+estate%22+OR+R... |
-| 🟢 OK | Macro Global (GNews) | 0% | https://news.google.com/rss/search?q=(inflation+OR+CPI+OR+PM... |
 | 🟢 OK | Trade / Sanctions | 0% | https://news.google.com/rss/search?q=(sanctions+OR+tariffs+O... |
-| 🟢 OK | Banking Results | 0% | https://news.google.com/rss/search?q=(bank+OR+banque)+(resul... |
 | 🟢 OK | Banking Regulation | 0% | https://news.google.com/rss/search?q=(%22Basel+IV%22+OR+%22B... |
 | 🟢 OK | Banking M&A | 0% | https://news.google.com/rss/search?q=(bank+OR+banque)+(merge... |
 | 🟢 OK | Nominations Finance | 0% | https://news.google.com/rss/search?q=(%22appointed+CEO%22+OR... |
 | 🟢 OK | Nominations Banques | 0% | https://news.google.com/rss/search?q=(%22appointed%22+OR+%22... |
 | 🟢 OK | ESG / Green Finance | 0% | https://news.google.com/rss/search?q=(%22green+bond%22+OR+%2... |
 | 🟢 OK | Commodities / Métaux | 0% | https://news.google.com/rss/search?q=(gold+OR+silver+OR+copp... |
-| 🟢 OK | Commodities / Agri | 0% | https://news.google.com/rss/search?q=(wheat+OR+corn+OR+soybe... |
 | 🟢 OK | Commodities / Énergie Prix | 0% | https://news.google.com/rss/search?q=(WTI+OR+%22Brent+crude%... |
-| 🟢 OK | OPEC / Oil Market | 0% | https://news.google.com/rss/search?q=(OPEC+OR+%22oil+product... |
 | 🟢 OK | Commodities / Marchés | 0% | https://news.google.com/rss/search?q=(commodity+OR+commoditi... |
 
 ## Dead Sources (disabled in next PR)
@@ -79,3 +79,4 @@ These sources failed in ≥80% of attempts and will be proposed for removal:
 - **BIS Research**: https://www.bis.org/doclist/bis_rss.xml
 - **IMF News**: https://www.imf.org/en/News/rss
 - **Reuters Commodities**: https://www.reutersagency.com/feed/?best-topics=commodities
+- **OPEC / Oil Market**: https://news.google.com/rss/search?q=(OPEC+OR+%22oil+production%22+OR+%22oil+supply+cut%22+OR+%22oil+demand%22+OR+%22OPEC+decision%22)+when:1d&hl=en
